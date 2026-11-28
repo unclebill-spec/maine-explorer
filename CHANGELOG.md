@@ -2,6 +2,9 @@
 
 Newest first. Times are ET.
 
+## 2026-11-28
+- 08:59 ET: Listings refresh r27: +0 new, -0 sold/off-market, 0 price drops, 0 price changes; bigland/cavefalls/perm refreshed (r27-2026-11-28)
+
 ## 2026-11-27
 - 00:17 ET: Listings refresh r26: +0 new, -6 sold/off-market, 17 price drops, 17 price changes; bigland/cavefalls/perm refreshed (r26-2026-11-26)
 
